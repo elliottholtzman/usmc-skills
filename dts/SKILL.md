@@ -26,6 +26,9 @@ Last verified: 2026-10-31 · For travelers (Permissions 0). Not mapped: amendmen
 8. `location.href` comes back blanked too: read `viewOnly` and `pageState` from the URL in the tool result's tab context. On Review pages key on `pageState`, not `page`. If an editable draft's URL shows `viewOnly=true` (can happen after cancelling Edit Itinerary), reload it with `viewOnly=false`.
 9. If a tool reports "not connected", retry once. If calls keep failing with "Cannot access a chrome-extension:// URL of different extension", re-navigate the tab to its current URL (saved DTS data persists). A redirect to `www.defensetravel.osd.mil` with Chrome's "Privacy error" means DTS is down (the header System Status shows a warning): wait and retry; never click through the certificate warning.
 
+## Text you type for the traveler
+Justifications, comments to the AO and expense notes: one short sentence with only the facts the flag or field asks for (document, dates, reason), e.g. TRAVEL DATE OVERLAP: "Prior TDY <doc name> ended <date>; this TDY began the same day." Don't restate the flag, retell the trip or argue the entitlement.
+
 ## Where to look
 All in `references/`; open only the file the task needs.
 
