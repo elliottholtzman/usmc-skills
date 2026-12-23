@@ -4,7 +4,7 @@ description: "Ground-truth map of the Defense Travel System (DTS, dtsproweb.defe
 ---
 
 # DTS
-Last verified: 2026-10-31 · For travelers (Permissions 0). Not mapped: amendments and adjustments (the "Create Amendment..." and "Manage Adjustments" dialogs, a submitted document's card "Edit", and after); on a TDY voucher, Edit Itinerary, GTCC transaction import, and SPP and advance requests. Map new pages per "When DTS changes".
+Last verified: 2026-10-31 · For travelers (Permissions 0). Not mapped: amendments and adjustments (the "Create Amendment..." and "Manage Adjustments" dialogs, and a submitted document's card "Edit" other than on a returned voucher); on a TDY voucher, Edit Itinerary, GTCC transaction import, and SPP and advance requests. Map new pages per "When DTS changes".
 
 ## Safety lines
 - Signing, approving and certifying are the user's (CAC and PIN): take the document as far as asked, then hand off. Never tick the signature box (`#docStatus`) or click "Submit Completed Document".
